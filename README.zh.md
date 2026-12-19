@@ -74,3 +74,7 @@ claude plugin install gamble-with-claude-code@gamble-with-claude-code
 ---
 
 与 Anthropic 无关。只是一个有 token 瘾的粉丝。
+
+## 许可证
+
+项目原创内容采用 [MITNC-1.0](LICENSE)，源代码可用，但这不是开源许可证。第三方软件、商标以及演示中的第三方内容不适用本许可证。独立使用 Claude Code 与向 Anthropic 授权是两回事，见第 2(c) 条。
