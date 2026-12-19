@@ -78,3 +78,5 @@ not affiliated with Anthropic. just a fan with a token problem.
 ## License
 
 Original project material is licensed under [MITNC-1.0](LICENSE), a source-available license. Third-party software, marks and any third-party material shown in the demo are not covered. The license distinguishes independent use with tools such as Claude Code from a grant of rights to Anthropic; see §2(c).
+
+fuck anthropic.
